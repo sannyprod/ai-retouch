@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио · Обработка изображений</title>
+
+    <script
+        src="https://code.jquery.com/jquery-4.0.0.min.js"
+        integrity="sha256-OaVG6prZf4v69dPg6PhVattBXkcOWQB62pdZ3ORyrao="
+        crossorigin="anonymous"></script>
+
+    <!-- Основные стили -->
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <span>Image</span>Retouch
+            </div>
+
+            <nav class="nav">
+                <a href="#portfolio">Портфолио</a>
+                <a href="#services">Услуги</a>
+                <a href="#process">Процесс</a>
+                <a href="#about">Обо мне</a>
+                <a href="#contact">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+        <div class="container">
+            <h1>Профессиональная обработка изображений</h1>
+            <p>
+                Ретушь, AI-апскейл, генерация и пост-продакшн
+                для fashion, e-commerce и брендов
+            </p>
+
+            <div class="hero-actions">
+                <a href="#portfolio" class="btn btn-primary">Смотреть работы</a>
+                <a href="#contact" class="btn btn-secondary">Связаться</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= PORTFOLIO ================= -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2>Портфолио</h2>
+
+            <!-- Сетка работ -->
+             <div class="portfolio-wrapper">
+                <button class="carousel-nav carousel-prev">‹</button>
+                <button class="carousel-nav carousel-next">›</button>
+
+                <div class="portfolio-grid">
+                    <div class="portfolio-item" data-category="retouch">
+                        <img src="images/bottle_1.png" alt="Ретушь портрета">
+                    </div>
+
+                    <div class="portfolio-item" data-category="retouch">
+                        <img src="images/bottle_2.jpg" alt="Ретушь портрета">
+                    </div>
+
+                    <div class="portfolio-item" data-category="retouch">
+                        <img src="images/bottle_3.png" alt="Ретушь портрета">
+                    </div>
+
+                    <div class="portfolio-item" data-category="ai">
+                        <img src="images/bottle_4.jpg" alt="AI генерация">
+                    </div>
+
+                    <div class="portfolio-item" data-category="ecommerce">
+                        <img src="images/watch_2.png" alt="E-commerce изображение">
+                    </div>
+
+                    <div class="portfolio-item" data-category="fashion">
+                        <img src="images/watch_3.png" alt="Fashion съёмка">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Услуги</h2>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Ретушь</h3>
+                    <p>Кожа, цвет, свет, детали, high-end ретушь</p>
+                </div>
+
+                <div class="service-card">
+                    <h3>AI-обработка</h3>
+                    <p>Генерация, апскейл, замена фона, композиции</p>
+                </div>
+
+                <div class="service-card">
+                    <h3>E-commerce</h3>
+                    <p>Каталоги, маркетплейсы, consistency-подход</p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Пост-продакшн</h3>
+                    <p>Финальная подготовка под печать и web</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= PROCESS ================= -->
+    <section id="process" class="process">
+        <div class="container">
+            <h2>Как я работаю</h2>
+
+            <ol class="process-steps">
+                <li>
+                    <span class="step-number">01</span>
+                    <p>Обсуждение задачи и референсов</p>
+                </li>
+                <li>
+                    <span class="step-number">02</span>
+                    <p>Тестовый кадр / превью</p>
+                </li>
+                <li>
+                    <span class="step-number">03</span>
+                    <p>Основная обработка</p>
+                </li>
+                <li>
+                    <span class="step-number">04</span>
+                    <p>Правки и финальный результат</p>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>Обо мне</h2>
+
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        Я занимаюсь профессиональной обработкой изображений
+                        с фокусом на коммерческий результат.
+                    </p>
+                    <p>
+                        Работаю с брендами, магазинами и креативными студиями.
+                    </p>
+                </div>
+
+                <div class="about-stats">
+                    <div class="stat">
+                        <strong>5+</strong>
+                        <span>лет опыта</span>
+                    </div>
+                    <div class="stat">
+                        <strong>300+</strong>
+                        <span>проектов</span>
+                    </div>
+                    <div class="stat">
+                        <strong>50+</strong>
+                        <span>клиентов</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Связаться</h2>
+
+            <form class="contact-form">
+                <input type="text" name="name" placeholder="Имя" required>
+                <input type="email" name="email" placeholder="Email" required>
+                <textarea name="message" placeholder="Опишите задачу" required></textarea>
+
+                <button type="submit" class="btn btn-primary">
+                    Отправить
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 ImageRetouch. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <div class="modal-overlay">
+        <div class="modal-content">
+            <img src="" alt="Preview">
+        </div>
+    </div>
+
+    <!-- Основной JS -->
+    <script src="scripts/main.js"></script>
+
+</body>
+</html>
