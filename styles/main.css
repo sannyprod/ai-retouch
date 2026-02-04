@@ -1,3 +1,136 @@
+@media (max-width: 600px) {
+    body {
+        font-size: 14px;
+    }
+
+    .container {
+        padding: 0 16px;
+    }
+
+    section {
+        padding: 60px 0 !important;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 24px;
+        margin-bottom: 32px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 600px) {
+    .header .container {
+        flex-direction: column;
+        height: auto !important;
+        padding: 12px 0;
+    }
+
+    .nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 12px !important;
+        margin-top: 12px;
+    }
+
+    .nav a {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 600px) {
+    .hero {
+        text-align: center;
+    }
+
+    .hero p {
+        margin: 16px auto 32px;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        gap: 12px;
+    }
+}
+
+@media (max-width: 600px) {
+    .portfolio-grid {
+        flex-wrap: nowrap;
+    }
+
+    .portfolio-item {
+        flex: 0 0 100% !important; /* одно изображение на экран */
+    }
+
+    .carousel-nav {
+        width: 36px;
+        height: 36px;
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 600px) {
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-card {
+        padding: 24px;
+    }
+}
+
+@media (max-width: 600px) {
+    .process-steps {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .process-steps li {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .about-stats {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .stat {
+        padding: 16px;
+    }
+}
+
+@media (max-width: 600px) {
+    .contact-form {
+        max-width: 100%;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        padding: 12px 14px;
+    }
+}
+
+@media (max-width: 600px) {
+    .footer {
+        padding: 24px 0;
+        font-size: 12px;
+    }
+}
+
+
 /* ================= RESET ================= */
 *,
 *::before,
@@ -148,7 +281,7 @@ p {
 
 /* ================= HERO ================= */
 .hero {
-    padding: 140px 0 160px;
+    /* padding: 40px 0 40px; */
 }
 
 .hero p {
@@ -423,6 +556,7 @@ p {
     justify-content: center;
     z-index: 1000;
     pointer-events: none;
+    opacity: 0;
     transition: opacity 0.25s ease;
 }
 
